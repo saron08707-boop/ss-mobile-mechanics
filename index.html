@@ -9,7 +9,7 @@
 <meta property="og:title" content="S&S Mobile Mechanics | We Come to You">
 <meta property="og:description" content="Mobile auto repair and roadside service in Northeast Georgia. Call or text (706) 988-0585 for a fast quote.">
 <meta property="og:type" content="website">
-<link rel="icon" href="assets/img/ss-logo.png" type="image/png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@
   "slogan": "Reliable Mobile Auto Repair & Roadside Service — We Come to You",
   "telephone": "+1-706-988-0585",
   "priceRange": "$$",
-  "image": "assets/img/ss-logo.png",
+  "image": "assets/img/ss-emblem.svg",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "75 Old Fish Pond Rd",
@@ -33,6 +33,7 @@
     "addressCountry": "US"
   },
   "areaServed": ["Canon, GA", "Northeast Georgia"],
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520",
   "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "216" },
   "openingHoursSpecification": [
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" }
@@ -43,12 +44,43 @@
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 
+<!-- ============ EMBLEM SYMBOL ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="ssTopArc" d="M 46 106 A 126 74 0 0 1 294 106"/>
+    <path id="ssBottomArc" d="M 34 112 A 138 82 0 0 0 306 112"/>
+    <clipPath id="ssInnerClip"><ellipse cx="170" cy="105" rx="158" ry="94"/></clipPath>
+    <symbol id="ssEmblem" viewBox="0 0 340 210">
+      <ellipse cx="170" cy="105" rx="166" ry="101" fill="#0b0c0e"/>
+      <ellipse cx="170" cy="105" rx="166" ry="101" fill="none" stroke="#f5a524" stroke-width="5"/>
+      <ellipse cx="170" cy="105" rx="157" ry="93" fill="#17191d" fill-opacity=".9"/>
+      <ellipse cx="170" cy="105" rx="153" ry="89" fill="none" stroke="#f5a524" stroke-width="1.5" stroke-opacity=".55"/>
+      <text font-family="'Barlow Condensed',Impact,'Arial Narrow',sans-serif" font-size="21" font-weight="800" letter-spacing="3" fill="#f5a524" text-anchor="middle"><textPath href="#ssTopArc" startOffset="50%">(706) 988-0585</textPath></text>
+      <text x="170" y="152" text-anchor="middle" font-family="'Barlow Condensed',Impact,'Arial Narrow',sans-serif" font-size="22" font-weight="800" letter-spacing="7" fill="#f5a524">MOBILE</text>
+      <text font-family="'Barlow Condensed',Impact,'Arial Narrow',sans-serif" font-size="22" font-weight="800" letter-spacing="5" fill="#ffffff" text-anchor="middle"><textPath href="#ssBottomArc" startOffset="50%">MECHANICS</textPath></text>
+      <g clip-path="url(#ssInnerClip)">
+        <g>
+          <circle cx="44" cy="102" r="21" fill="#f5a524"/>
+          <circle cx="296" cy="102" r="21" fill="#f5a524"/>
+          <rect x="62" y="91" width="216" height="22" rx="4" fill="#f5a524"/>
+          <path d="M44 102 L14 89 L14 115 Z M296 102 L326 89 L326 115 Z" fill="#17191d"/>
+          <circle cx="44" cy="102" r="21" fill="none" stroke="#0b0c0e" stroke-width="3"/>
+          <circle cx="296" cy="102" r="21" fill="none" stroke="#0b0c0e" stroke-width="3"/>
+          <rect x="62" y="91" width="216" height="22" fill="none" stroke="#0b0c0e" stroke-width="3"/>
+          <path d="M44 102 L14 89 L14 115 Z M296 102 L326 89 L326 115 Z" fill="none" stroke="#0b0c0e" stroke-width="3" stroke-linejoin="round"/>
+        </g>
+        <text x="170" y="129" text-anchor="middle" font-family="'Barlow Condensed',Impact,'Arial Narrow',sans-serif" font-size="84" font-weight="900" font-style="italic" letter-spacing="0" fill="#ffffff" stroke="#0b0c0e" stroke-width="8" stroke-linejoin="round" paint-order="stroke">S&amp;S</text>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
 <!-- ============ STICKY TOP BAR ============ -->
 <header class="site-header" id="siteHeader">
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="S&amp;S Mobile Mechanics, back to top">
       <span class="brand-emblem">
-        <img src="assets/img/ss-logo.png" width="300" height="300" alt="S&amp;S Mobile Mechanics logo">
+        <svg viewBox="0 0 340 210" aria-hidden="true" focusable="false"><use href="#ssEmblem"/></svg>
       </span>
       <span class="brand-text">
         <strong>S&amp;S</strong>
@@ -79,7 +111,7 @@
     <div class="hero-stripes" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-copy">
-        <p class="hero-kicker"><span class="pulse-dot" aria-hidden="true"></span> Canon, GA &middot; Serving Northeast Georgia</p>
+        <a class="hero-kicker" href="https://www.google.com/maps/search/?api=1&amp;query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520" target="_blank" rel="noopener noreferrer" aria-label="Canon, GA and Northeast Georgia service area. Open our location in Google Maps (opens in a new tab)"><span class="pulse-dot" aria-hidden="true"></span> Canon, GA &middot; Serving Northeast Georgia <span class="hero-kicker-go" aria-hidden="true">&#8599;</span></a>
         <h1 id="heroTitle">
           <span>Mobile Auto Repair</span>
           <em>We Come To You.</em>
@@ -106,7 +138,7 @@
 
       <div class="hero-card" aria-label="Quick contact">
         <div class="hero-card-badge">Emergency Roadside Available</div>
-        <img class="hero-logo" src="assets/img/ss-logo.png" width="300" height="300" alt="S&amp;S Mobile Mechanics emblem">
+        <svg class="hero-logo" viewBox="0 0 340 210" role="img" aria-label="S&amp;S Mobile Mechanics emblem"><use href="#ssEmblem"/></svg>
         <div class="hero-card-body">
           <p class="hero-card-title">Stuck right now?</p>
           <p class="hero-card-sub">Text us a photo of your car and describe the problem. Fast quotes, honest answers.</p>
@@ -328,7 +360,7 @@
             </li>
             <li>
               <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 18s6-5.1 6-10a6 6 0 1 0-12 0c0 4.9 6 10 6 10Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="8" r="2.1" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
-              <div><small>Service Area</small><strong class="contact-value contact-value--sm">Canon, GA &amp; Surrounding Northeast Georgia</strong><span class="contact-sub">75 Old Fish Pond Rd, Canon, GA 30520</span></div>
+              <div><small>Service Area</small><a class="contact-value contact-value--sm" href="https://www.google.com/maps/search/?api=1&amp;query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520" target="_blank" rel="noopener noreferrer" aria-label="Service area: Canon, GA and surrounding Northeast Georgia. Open our location in Google Maps (opens in a new tab)">Canon, GA &amp; Surrounding Northeast Georgia</a><a class="contact-sub contact-sub--link" href="https://www.google.com/maps/search/?api=1&amp;query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520" target="_blank" rel="noopener noreferrer" aria-label="Open 75 Old Fish Pond Rd, Canon, GA 30520 in Google Maps (opens in a new tab)">75 Old Fish Pond Rd, Canon, GA 30520 <span aria-hidden="true">&#8599;</span></a></div>
             </li>
             <li>
               <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 5.8V10l2.7 1.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
@@ -406,7 +438,7 @@
   <div class="container footer-grid">
     <div class="footer-brand">
       <a class="brand brand--footer" href="#top" aria-label="S&amp;S Mobile Mechanics, back to top">
-        <span class="brand-emblem"><img src="assets/img/ss-logo.png" width="300" height="300" alt=""></span>
+        <span class="brand-emblem"><svg viewBox="0 0 340 210" aria-hidden="true" focusable="false"><use href="#ssEmblem"/></svg></span>
         <span class="brand-text"><strong>S&amp;S</strong><span>Mobile Mechanics</span></span>
       </a>
       <p>Reliable Mobile Auto Repair &amp; Roadside Service — We Come to You.</p>
@@ -414,8 +446,8 @@
 
     <div class="footer-col">
       <h3>Location</h3>
-      <address>Canon, GA 30520<br>(Serving Northeast Georgia)</address>
-      <p class="footer-sub">75 Old Fish Pond Rd, Canon, GA 30520</p>
+      <address><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520" target="_blank" rel="noopener noreferrer" aria-label="Canon, GA 30520, serving Northeast Georgia. Open our location in Google Maps (opens in a new tab)">Canon, GA 30520<br>(Serving Northeast Georgia)</a></address>
+      <p class="footer-sub"><a class="map-link map-link--sub" href="https://www.google.com/maps/search/?api=1&amp;query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520" target="_blank" rel="noopener noreferrer" aria-label="Open 75 Old Fish Pond Rd, Canon, GA 30520 in Google Maps (opens in a new tab)">75 Old Fish Pond Rd, Canon, GA 30520 <span aria-hidden="true">&#8599;</span></a></p>
     </div>
 
     <div class="footer-col">
@@ -439,7 +471,7 @@
 
   <div class="container footer-bottom">
     <p>&copy; <span id="year">2026</span> S&amp;S Mobile Mechanics. All rights reserved.</p>
-    <p>Canon, GA 30520 &middot; <a href="tel:+17069880585">(706) 988-0585</a></p>
+    <p><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=75+Old+Fish+Pond+Rd,+Canon,+GA+30520" target="_blank" rel="noopener noreferrer" aria-label="Canon, GA 30520. Open our location in Google Maps (opens in a new tab)">Canon, GA 30520</a> &middot; <a href="tel:+17069880585">(706) 988-0585</a></p>
   </div>
 </footer>
 

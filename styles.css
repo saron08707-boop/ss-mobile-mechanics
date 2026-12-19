@@ -78,12 +78,8 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
 
 /* ---------- brand ---------- */
 .brand{display:flex;align-items:center;gap:11px;flex:none}
-.brand-emblem{
-  display:block;width:52px;height:52px;flex:none;overflow:hidden;border-radius:50%;
-  border:2px solid var(--amber);background:var(--charcoal);
-  box-shadow:0 4px 12px -4px rgba(0,0,0,.5);
-}
-.brand-emblem img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.brand-emblem{display:block;width:84px;height:52px;flex:none}
+.brand-emblem svg{width:100%;height:100%;display:block}
 .brand-text{display:flex;flex-direction:column;line-height:.92}
 .brand-text strong{font-family:var(--display);font-size:1.7rem;font-weight:900;letter-spacing:.03em;color:#fff}
 .brand-text span{font-family:var(--display);font-size:.78rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--amber)}
@@ -126,7 +122,10 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
   display:inline-flex;align-items:center;gap:9px;padding:7px 13px;
   border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.05);
   color:#e2e4e8;font-size:.68rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;line-height:1.2;
+  transition:border-color .16s ease,background .16s ease,color .16s ease;
 }
+a.hero-kicker:hover{border-color:var(--amber);background:rgba(245,165,36,.12);color:#fff}
+.hero-kicker-go{color:var(--amber);font-size:.86rem;line-height:1;letter-spacing:0}
 .hero h1{margin-top:20px;color:#fff;text-transform:uppercase;font-size:clamp(2.9rem,6vw,4.9rem);line-height:.88;letter-spacing:.005em}
 .hero h1 span,.hero h1 em{display:block}
 .hero h1 em{color:var(--amber);font-style:normal}
@@ -158,7 +157,7 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
   letter-spacing:.07em;text-transform:uppercase;line-height:1;
 }
 .hero-logo{
-  width:100%;aspect-ratio:1/1;object-fit:contain;padding:22px 20px 10px;
+  width:100%;max-width:420px;height:auto;aspect-ratio:340/210;margin:0 auto;padding:44px 20px 8px;
   background:radial-gradient(60% 60% at 50% 45%,rgba(245,165,36,.16),transparent 70%);
 }
 .hero-card-body{padding:6px 22px 24px;text-align:center}
@@ -318,6 +317,9 @@ section[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
 .contact-value--sm{font-size:1.12rem;line-height:1.25}
 a.contact-value:hover{color:var(--amber)}
 .contact-sub{display:block;margin-top:3px;color:#9ba0a8;font-size:.8rem;line-height:1.4}
+.contact-sub--link{color:#c3c7ce;text-decoration:underline;text-decoration-color:rgba(245,165,36,.55);text-underline-offset:3px;transition:color .16s ease}
+.contact-sub--link:hover{color:var(--amber)}
+.contact-sub--link span{color:var(--amber)}
 
 .quote-form{padding:36px 38px 30px;background:#fff}
 .form-head h3{margin-bottom:6px;font-size:clamp(1.9rem,2.6vw,2.25rem);line-height:1;text-transform:uppercase;color:var(--black)}
@@ -362,6 +364,10 @@ a.contact-value:hover{color:var(--amber)}
 .footer-col h3{color:#fff;font-size:1rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
 .footer-col address{font-style:normal;font-size:.9rem;line-height:1.65;color:#d0d3d8}
 .footer-sub{margin-top:6px;color:#8a9099;font-size:.82rem;line-height:1.55}
+.map-link{transition:color .16s ease}
+.map-link:hover,.map-link:focus-visible{color:var(--amber)}
+.map-link--sub{display:inline-block;text-decoration:underline;text-decoration-color:rgba(245,165,36,.55);text-underline-offset:3px}
+.map-link--sub span{color:var(--amber)}
 .footer-phone{display:inline-block;font-family:var(--display);font-size:1.9rem;font-weight:900;letter-spacing:.03em;color:var(--amber);line-height:1}
 .footer-phone:hover{color:#fff}
 .footer-links{display:grid;gap:7px}
@@ -385,7 +391,7 @@ a.contact-value:hover{color:var(--amber)}
 @media (max-width:960px){
   .hero-grid{grid-template-columns:1fr;gap:34px}
   .hero-card{max-width:440px;margin:0 auto;width:100%}
-  .hero-card .hero-logo{max-height:320px;aspect-ratio:auto;height:auto}
+  .hero-card .hero-logo{padding-top:40px}
   .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .service-card--accent{grid-column:span 2}
@@ -400,7 +406,7 @@ a.contact-value:hover{color:var(--amber)}
   body{padding-bottom:76px}
   .site-header{position:sticky}
   .header-inner{min-height:64px;gap:10px}
-  .brand-emblem{width:44px;height:44px}
+  .brand-emblem{width:70px;height:44px}
   .brand-text strong{font-size:1.35rem}
   .brand-text span{font-size:.62rem;letter-spacing:.13em}
   .nav{display:none}
@@ -414,7 +420,7 @@ a.contact-value:hover{color:var(--amber)}
     min-height:42px;padding:0 12px;font-size:.86rem;letter-spacing:.02em;
     background:transparent;border-color:rgba(255,255,255,.4);color:#fff;
   }
-  .header-actions .btn-quote::before{content:"Fast Quote"}
+  .header-actions .btn-quote::before{content:"Fast Quote";font-size:.86rem}
   .header-actions .btn-quote{font-size:0}
   .mobile-bar{
     position:fixed;left:0;right:0;bottom:0;z-index:400;
@@ -442,8 +448,9 @@ a.contact-value:hover{color:var(--amber)}
   .brand-text span{display:none}
   .brand-text strong{font-size:1.5rem}
   .header-actions .btn-call span::before{content:"Call / Text"}
-  .header-actions .btn-quote::before{content:"Quote"}
+  .header-actions .btn-quote::before{content:"Quote";font-size:.86rem}
   .hero h1{font-size:clamp(2.6rem,12vw,3.4rem)}
+  .hero-kicker{font-size:.6rem;letter-spacing:.08em;padding:7px 12px;gap:7px}
   .hero-card-badge{font-size:.76rem;padding:6px 9px}
   .how-cta .btn{width:100%}
   .header-actions{gap:6px}
